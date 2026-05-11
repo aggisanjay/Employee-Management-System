@@ -6,7 +6,6 @@ backend/node_modules/
 frontend/node_modules/
 
 # Environment Variables
-.env
 backend/.env
 frontend/.env
 
@@ -22,10 +21,13 @@ yarn-debug.log*
 yarn-error.log*
 
 # IDE / OS Files
-.vscode/
 .idea/
 .DS_Store
 Thumbs.db
 
 # Inngest
 .inngest/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
